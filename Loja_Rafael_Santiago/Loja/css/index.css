@@ -1,9 +1,60 @@
 body{
-    font-family: Arial, sans-serif;
+    background-color: rgb(2, 2, 69);
 }
 
-header{
-    background-color: red;
+
+
+.center-title {
+    text-align: center
+}
+
+.center-img {
+    text-align: center;
+}
+
+fieldset {
+    background-color: rgb(92, 163, 243);
+    border-color: rgb(92, 163, 243);
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+input[type="text"],
+input[type="search"] {
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+    border-color: white;
+    width: 300px;
+
+}
+
+input[type="number"] {
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+    border-color: white;
+    width: 280px;
+}
+
+h1 {
+    background-color: grey;
     padding: 20px;
     color: white;
 }
+
+select {
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+    border-color: white;
+    width: 300px;
+}
+
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+

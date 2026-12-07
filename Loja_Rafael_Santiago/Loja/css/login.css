@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(2, 2, 69)
+}
+
+header{
+    background-color: grey;
+    color: white;
+}
+
+.center-title{
+    text-align: center;
+}
+
+fieldset {
+    background-color: rgb(92, 163, 243);
+    border-color: rgb(92, 163, 243);
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    padding: 124px;
+
+}
+
+input[type="email"],
+input[type="password"] {
+    border-radius: 10px;
+    background-color: white;
+    padding: 10px;
+    border-color: white;
+    width: 300px;
+
+}
+
+.padding-size{
+    padding: 20px;
+}
+
