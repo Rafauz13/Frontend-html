@@ -1,14 +1,14 @@
-body{
+body {
     font-family: Arial, sans-serif;
     background-color: rgb(2, 2, 69)
 }
 
-header{
-    background-color: grey;
+header {
+    background-color: rgb(2, 2, 69);
     color: white;
 }
 
-.center-title{
+.center-title {
     text-align: center;
 }
 
@@ -33,7 +33,16 @@ input[type="password"] {
 
 }
 
-.padding-size{
+.padding-size {
     padding: 20px;
 }
 
+button {
+    border-radius: 20px;
+    width: 300px;
+    height: 50px;
+    background-color: rgb(5, 5, 173);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
